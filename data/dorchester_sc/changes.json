@@ -5716,5 +5716,25 @@
       }
     ],
     "removed": []
+  },
+  {
+    "date": "2026-12-02",
+    "list_type": "real_property",
+    "added_count": 1,
+    "removed_count": 1,
+    "added": [
+      {
+        "name": "HUGGINS PAULA",
+        "parcel_id": "118-00-00-163.000-C",
+        "total_balance_due": 1808.89
+      }
+    ],
+    "removed": [
+      {
+        "name": "POWERS BRETT AUSTIN",
+        "parcel_id": "163-01-09-060.000-C",
+        "total_balance_due": 6699.29
+      }
+    ]
   }
 ]
