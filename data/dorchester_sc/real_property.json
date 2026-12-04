@@ -3,13 +3,23 @@
   "state": "SC",
   "list_type": "real_property",
   "source_url": "https://as400.dorchestercounty.net/webapps/dtx000200.pgm",
-  "scraped_at": "2026-12-03T14:11:41.110564+00:00",
-  "record_count": 8,
+  "scraped_at": "2026-12-04T20:07:26.469524+00:00",
+  "record_count": 15,
   "site_reported_total_accounts": null,
   "site_reported_total_balance_due": null,
-  "parsed_total_balance_due": 42398.35,
+  "parsed_total_balance_due": 114121.29,
   "totals_match": false,
   "records": [
+    {
+      "name": "BUNNENBERG TODD E & LENA G (JTRO",
+      "parcel_id": "159-01-28-015.000-C",
+      "id_type": "tms",
+      "total_balance_due": 18264.12,
+      "prior_years_unpaid": [
+        "2024"
+      ],
+      "formerly_owned_by": []
+    },
     {
       "name": "CORREA MAX A & MILTON J SHININ (",
       "parcel_id": "181-03-04-058.000-C",
@@ -27,11 +37,47 @@
       "formerly_owned_by": []
     },
     {
+      "name": "EVANS SHERRIE",
+      "parcel_id": "154-15-04-020.000-C",
+      "id_type": "tms",
+      "total_balance_due": 8293.15,
+      "prior_years_unpaid": [
+        "2024"
+      ],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "FEATHERS JOSHUA ALLEN & TAMARA K",
+      "parcel_id": "146-12-03-006.000-C",
+      "id_type": "tms",
+      "total_balance_due": 4741.46,
+      "prior_years_unpaid": [],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "HAMILTON KARA A",
+      "parcel_id": "136-16-09-005.000-C",
+      "id_type": "tms",
+      "total_balance_due": 7349.47,
+      "prior_years_unpaid": [],
+      "formerly_owned_by": []
+    },
+    {
       "name": "HAYES DEREK & NORA (JTROS)",
       "parcel_id": "145-06-06-015.004-C",
       "id_type": "tms",
       "total_balance_due": 2444.16,
       "prior_years_unpaid": [],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "HERNANDEZ CHRISTOPHER R & JANEIR",
+      "parcel_id": "172-01-00-027.000-C",
+      "id_type": "tms",
+      "total_balance_due": 12193.61,
+      "prior_years_unpaid": [
+        "2024"
+      ],
       "formerly_owned_by": []
     },
     {
@@ -65,6 +111,22 @@
       "parcel_id": "044-00-00-128.000-C",
       "id_type": "tms",
       "total_balance_due": 160.13,
+      "prior_years_unpaid": [],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "PELC GRZEGORZ & BEATA (JTROS)",
+      "parcel_id": "121-03-04-045.000-C",
+      "id_type": "tms",
+      "total_balance_due": 7042.82,
+      "prior_years_unpaid": [],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "PRINGLE PHILICIA BAUGH (TRUSTEE)",
+      "parcel_id": "180-08-01-008.000-C",
+      "id_type": "tms",
+      "total_balance_due": 13838.31,
       "prior_years_unpaid": [],
       "formerly_owned_by": []
     },

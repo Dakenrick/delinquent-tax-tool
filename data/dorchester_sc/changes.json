@@ -5736,5 +5736,49 @@
         "total_balance_due": 6699.29
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "list_type": "real_property",
+    "added_count": 7,
+    "removed_count": 0,
+    "added": [
+      {
+        "name": "HERNANDEZ CHRISTOPHER R & JANEIR",
+        "parcel_id": "172-01-00-027.000-C",
+        "total_balance_due": 12193.61
+      },
+      {
+        "name": "EVANS SHERRIE",
+        "parcel_id": "154-15-04-020.000-C",
+        "total_balance_due": 8293.15
+      },
+      {
+        "name": "PRINGLE PHILICIA BAUGH (TRUSTEE)",
+        "parcel_id": "180-08-01-008.000-C",
+        "total_balance_due": 13838.31
+      },
+      {
+        "name": "BUNNENBERG TODD E & LENA G (JTRO",
+        "parcel_id": "159-01-28-015.000-C",
+        "total_balance_due": 18264.12
+      },
+      {
+        "name": "HAMILTON KARA A",
+        "parcel_id": "136-16-09-005.000-C",
+        "total_balance_due": 7349.47
+      },
+      {
+        "name": "FEATHERS JOSHUA ALLEN & TAMARA K",
+        "parcel_id": "146-12-03-006.000-C",
+        "total_balance_due": 4741.46
+      },
+      {
+        "name": "PELC GRZEGORZ & BEATA (JTROS)",
+        "parcel_id": "121-03-04-045.000-C",
+        "total_balance_due": 7042.82
+      }
+    ],
+    "removed": []
   }
 ]
