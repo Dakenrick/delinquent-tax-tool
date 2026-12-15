@@ -5780,5 +5780,19 @@
       }
     ],
     "removed": []
+  },
+  {
+    "date": "2026-12-15",
+    "list_type": "real_property",
+    "added_count": 1,
+    "removed_count": 0,
+    "added": [
+      {
+        "name": "CAYTON BRANDON LEE & KASIE LEE (",
+        "parcel_id": "128-12-02-011.000-C",
+        "total_balance_due": 11324.04
+      }
+    ],
+    "removed": []
   }
 ]

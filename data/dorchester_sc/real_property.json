@@ -3,11 +3,11 @@
   "state": "SC",
   "list_type": "real_property",
   "source_url": "https://as400.dorchestercounty.net/webapps/dtx000200.pgm",
-  "scraped_at": "2026-12-14T02:58:24.053906+00:00",
-  "record_count": 15,
+  "scraped_at": "2026-12-15T09:11:22.195341+00:00",
+  "record_count": 16,
   "site_reported_total_accounts": null,
   "site_reported_total_balance_due": null,
-  "parsed_total_balance_due": 114121.29,
+  "parsed_total_balance_due": 128336.97,
   "totals_match": false,
   "records": [
     {
@@ -15,6 +15,16 @@
       "parcel_id": "159-01-28-015.000-C",
       "id_type": "tms",
       "total_balance_due": 18264.12,
+      "prior_years_unpaid": [
+        "2024"
+      ],
+      "formerly_owned_by": []
+    },
+    {
+      "name": "CAYTON BRANDON LEE & KASIE LEE (",
+      "parcel_id": "128-12-02-011.000-C",
+      "id_type": "tms",
+      "total_balance_due": 11324.04,
       "prior_years_unpaid": [
         "2024"
       ],
@@ -102,7 +112,7 @@
       "name": "MCELHANNON JONATHAN R & PERNILLA",
       "parcel_id": "159-07-01-057.000-C",
       "id_type": "tms",
-      "total_balance_due": 9824.58,
+      "total_balance_due": 11298.27,
       "prior_years_unpaid": [],
       "formerly_owned_by": []
     },
@@ -134,7 +144,7 @@
       "name": "THAMVANTHONGKHAM BOUNSOU & KIMBE",
       "parcel_id": "168-02-01-005.000-C",
       "id_type": "tms",
-      "total_balance_due": 9452.96,
+      "total_balance_due": 10870.91,
       "prior_years_unpaid": [],
       "formerly_owned_by": []
     }
