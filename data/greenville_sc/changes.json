@@ -9752,5 +9752,20 @@
         "total_balance_due": 1712.83
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "list_type": "tax_sale",
+    "added_count": 0,
+    "removed_count": 1,
+    "added": [],
+    "removed": [
+      {
+        "item_number": "6188",
+        "name": "FOXWORTH STEPHEN BRYANT BARRY",
+        "parcel_id": "0421000109300",
+        "total_balance_due": 955.89
+      }
+    ]
   }
 ]
