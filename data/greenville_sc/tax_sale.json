@@ -4,11 +4,11 @@
   "list_type": "tax_sale",
   "source_url": "https://www.greenvillecounty.org/appsas400/taxsale/",
   "tax_year": "2025",
-  "scraped_at": "2026-12-22T19:18:51.128664+00:00",
-  "record_count": 395,
+  "scraped_at": "2026-12-23T18:58:56.934216+00:00",
+  "record_count": 393,
   "site_reported_total_accounts": null,
   "site_reported_total_balance_due": null,
-  "parsed_total_balance_due": 2425780.62,
+  "parsed_total_balance_due": 2423054.33,
   "totals_match": null,
   "records": [
     {
@@ -2060,14 +2060,6 @@
       "tax_year": "2025"
     },
     {
-      "item_number": "12820",
-      "parcel_id": "0498010103200",
-      "name": "MORGAN BESSIE MAE S",
-      "total_balance_due": 1184.22,
-      "detail_url": "https://www.greenvillecounty.org/appsas400/RealProperty/Details.aspx?TaxYear=2025&MapNumber=0498010103200",
-      "tax_year": "2025"
-    },
-    {
       "item_number": "13024",
       "parcel_id": "0535230108300",
       "name": "MTS GVL LLC",
@@ -2569,14 +2561,6 @@
       "name": "SCOTT HAROLD (IRA)",
       "total_balance_due": 3471.62,
       "detail_url": "https://www.greenvillecounty.org/appsas400/RealProperty/Details.aspx?TaxYear=2025&MapNumber=0422000101700",
-      "tax_year": "2025"
-    },
-    {
-      "item_number": "16228",
-      "parcel_id": "0616040100300",
-      "name": "SEAWRITE MARGARET SULLIVAN KAT",
-      "total_balance_due": 1542.07,
-      "detail_url": "https://www.greenvillecounty.org/appsas400/RealProperty/Details.aspx?TaxYear=2025&MapNumber=0616040100300",
       "tax_year": "2025"
     },
     {

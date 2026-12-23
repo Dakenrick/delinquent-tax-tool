@@ -9767,5 +9767,26 @@
         "total_balance_due": 955.89
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "list_type": "tax_sale",
+    "added_count": 0,
+    "removed_count": 2,
+    "added": [],
+    "removed": [
+      {
+        "item_number": "16228",
+        "name": "SEAWRITE MARGARET SULLIVAN KAT",
+        "parcel_id": "0616040100300",
+        "total_balance_due": 1542.07
+      },
+      {
+        "item_number": "12820",
+        "name": "MORGAN BESSIE MAE S",
+        "parcel_id": "0498010103200",
+        "total_balance_due": 1184.22
+      }
+    ]
   }
 ]
