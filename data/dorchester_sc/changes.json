@@ -5794,5 +5794,19 @@
       }
     ],
     "removed": []
+  },
+  {
+    "date": "2027-01-01",
+    "list_type": "real_property",
+    "added_count": 0,
+    "removed_count": 1,
+    "added": [],
+    "removed": [
+      {
+        "name": "EVANS SHERRIE",
+        "parcel_id": "154-15-04-020.000-C",
+        "total_balance_due": 8293.15
+      }
+    ]
   }
 ]
